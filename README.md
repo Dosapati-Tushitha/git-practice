@@ -1,6 +1,2 @@
-<<<<<<< HEAD
-This is my Git practice assignment
-=======
-This line is changed in main branch 
->>>>>>> main
-Added second change for practice
+This line is resolved after merging main and feature branch 
+Added second change for practice 
